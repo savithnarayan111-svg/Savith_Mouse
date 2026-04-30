@@ -10,10 +10,10 @@ const Home = () => {
   return (
     <>
       {/* Hero Section */}
-<div className='bg-black min-h-screen flex flex-col lg:flex-row items-center justify-center px-5 md:px-10 lg:px-16 pt-24 gap-10'>
+<div className='bg-black min-h-screen flex flex-col lg:flex-row items-center justify-around px-5 md:px-10 lg:px-16 pt-24 gap-8'>
 
   {/* LEFT CONTENT */}
-  <div className='max-w-xl text-center lg:text-left'>
+  <div className='max-w-xl lg:text-left'>
     <h1 className='text-white text-3xl md:text-5xl font-bold leading-tight'>
       G502 HERO WIRELESS
     </h1>
@@ -55,6 +55,15 @@ const Home = () => {
       G502
     </div>
 
+{/* <div className="hidden sm:block absolute 
+                top-1/2 left-1/2
+                -translate-x-1/2 -translate-y-1/2
+                -rotate-90
+                text-cyan-500 
+                text-[100px] md:text-[150px] lg:text-[200px] 
+                font-semibold z-0 whitespace-nowrap opacity-20">
+  G502
+</div> */}
     {/* IMAGE */}
     <img 
       src={img} 
