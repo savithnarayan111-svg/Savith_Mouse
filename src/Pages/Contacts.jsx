@@ -30,7 +30,7 @@ const Contacts = () => {
 
           <div className="flex items-center gap-4 py-2">
             <FiPhoneIncoming className="text-blue-500 text-xl" />
-            <p className="text-white">7894545</p>
+            <p className="text-white">9207018425</p>
           </div>
 
           <div className="flex items-center gap-4 py-2">
